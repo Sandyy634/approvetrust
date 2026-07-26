@@ -1,0 +1,42 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# --- Node / Vite ---
+node_modules/
+dist/
+.vite/
+*.log
+npm-debug.log*
+
+# --- Secrets & runtime state (NEVER commit) ---
+# CA private key + demo TLS material
+backend/ca/ca_key.pem
+backend/ca/tls/
+# SQLite demo DB (contains encrypted user keys, hashes, audit log)
+backend/*.db
+backend/*.db-journal
+backend/instance/
+
+# Env files
+.env
+.env.*
+!.env.example
+
+# --- Editors / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Claude Code local state ---
+.claude/
